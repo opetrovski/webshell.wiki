@@ -11,4 +11,6 @@ The following table lists all integrated external software packages and their li
 <tr><td>jackson-databind-2.2.0.jar</td><td>Apache License, Version 2.0</td></tr>
 <tr><td>log4j.jar</td><td>Apache License, Version 2.0</td></tr>
 <tr><td>postgresql-9.3-1102.jdbc41.jar</td><td>BSD License</td></tr>
+<tr><td>ace editor</td><td>BSD License</td></tr>
+<tr><td>Canvas Text Editor by Dmitriy Kubyshkin</td><td>BSD License</td></tr>
 </table>
