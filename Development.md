@@ -7,5 +7,5 @@
 <li>Import webshell project from Github
 <li>Adapt build.xml to your development environemnt
 <li>The ANT script creates the WAR file and deploys it to Glassfish
-<li>Open browser and go to http://<hostname>:<port>/webshell
+<li>Open browser and go to http://&lt;hostname&gt;:&lt;port&gt;/webshell
 </ul>
