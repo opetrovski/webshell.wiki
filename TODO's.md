@@ -1,5 +1,5 @@
 <ul>
-<li>Create Demo commands and shell scripts when initializing the database
+<li>Create example commands and shell scripts when initializing the database
 <li>Implement text selection with mouse in shell
 <li>Configure authentication
 <li>Implement log4 configuration reload
