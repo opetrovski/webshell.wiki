@@ -1,6 +1,6 @@
-<h2>TODO</h2>
 <ul>
 <li>Create Demo commands and shell scripts when initializing the database
+<li>Implement shell command history with up/down keys
 <li>Configure authentication
 <li>Implement log4 configuration reload
 <li>Make it work with Linux
