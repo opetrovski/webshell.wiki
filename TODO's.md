@@ -1,6 +1,6 @@
 <ul>
 <li>Create Demo commands and shell scripts when initializing the database
-<li>Implement shell command history with up/down keys
+<li>Implement text selection with mouse in shell
 <li>Configure authentication
 <li>Implement log4 configuration reload
 <li>Make it work with Linux
