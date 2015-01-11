@@ -2,6 +2,7 @@
 <li>Create example commands and shell scripts when initializing the database
 <li>Implement text selection with mouse in shell + context menu for copy/paste
 <li>Implement scrollbar in shell
+<li>Bug: After page reload shell is not responding
 <li>Configure authentication
 <li>Implement log4 configuration reload
 <li>Make it work with Linux
