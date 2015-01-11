@@ -1,3 +1,4 @@
+[Features](https://github.com/opetrovski/webshell/wiki/Features) <br>
 [Installation Guide](https://github.com/opetrovski/webshell/wiki/Installation-Guide) <br>
 [Licensing](https://github.com/opetrovski/webshell/wiki/Licensing) <br>
 [Architecture](https://github.com/opetrovski/webshell/wiki/Architecture) <br>
